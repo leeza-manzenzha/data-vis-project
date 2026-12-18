@@ -1,11 +1,4 @@
-Title,"Unemployment rate (aged 16 and over, seasonally adjusted): %"
-CDID,MGSX
-Source dataset ID,LMS
-PreUnit,
-Unit,%
-Release date,15/12/2026
-Next release,19-Jan-27
-Important notes,
+Year, Percentage
 1971,4.1
 1972,4.3
 1973,3.7
